@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bajrang Enterprises</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0b0f17;color:#fff;}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(10,15,30,0.95);
+  padding:18px 0;
+  z-index:1000;
+}
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo h2{color:#ff8c00;}
+.logo span{font-size:12px;color:#ccc;}
+nav a{
+  color:white;
+  margin-left:25px;
+  text-decoration:none;
+  font-weight:500;
+}
+nav a:hover{color:#ff8c00;}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+}
+.hero-content{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+.hero h1{
+  font-size:55px;
+  color:#ff8c00;
+}
+.hero p{
+  margin-top:15px;
+  font-size:20px;
+  max-width:600px;
+  color:#ddd;
+}
+.hero button{
+  margin-top:25px;
+  padding:14px 30px;
+  background:#ff8c00;
+  border:none;
+  font-size:16px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* SECTION */
+.section{
+  padding:90px 0;
+  background:#0f172a;
+}
+.section.light{background:#f4f6fa;color:#111;}
+.section h2{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:50px;
+}
+.section h2 span{color:#ff8c00;}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* CARD */
+.card{
+  background:#131c2f;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,.5);
+  transition:.3s;
+}
+.card:hover{transform:translateY(-10px);}
+.card h3{color:#ff8c00;margin-bottom:10px;}
+.card p{color:#ccc;font-size:15px;}
+
+/* CONTACT */
+.contact{
+  background:#05070c;
+}
+.contact-box{
+  background:#0f172a;
+  padding:35px;
+  border-radius:12px;
+}
+
+/* FOOTER */
+footer{
+  background:#020409;
+  color:#aaa;
+  text-align:center;
+  padding:25px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  color:white;
+  padding:14px 20px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <div class="logo">
+      <h2>Bajrang Enterprises</h2>
+      <span>Transforming Glass Into Art</span>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Premium Aluminium & Glass Solutions</h1>
+    <p>30+ Years of Experience in Aluminium Fabrication & Glass Projects</p>
+    <button onclick="location.href='#contact'">Get Quote</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <h2>Who <span>We Are</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Experience</h3>
+      <p>Serving since 1988 with excellence in aluminium and glass industry.</p>
+    </div>
+    <div class="card">
+      <h3>Quality</h3>
+      <p>We use premium materials ensuring durability and safety.</p>
+    </div>
+    <div class="card">
+      <h3>Trust</h3>
+      <p>Trusted by government & private organizations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section light" id="services">
+  <h2>Our <span>Services</span></h2>
+  <div class="grid">
+    <div class="card"><h3>Glass Facades</h3><p>Structural & curtain wall glazing.</p></div>
+    <div class="card"><h3>Aluminium Work</h3><p>Doors, windows & partitions.</p></div>
+    <div class="card"><h3>Interior Works</h3><p>ACP, gypsum & false ceiling.</p></div>
+    <div class="card"><h3>Projects</h3><p>Commercial & government contracts.</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <h2>Contact <span>Us</span></h2>
+  <div class="grid">
+    <div class="contact-box">
+      <p><b>📍 Address:</b><br>Singhu Border, Kundli, Sonipat</p>
+      <p><b>📞 Phone:</b><br>+91 98710 88186<br>+91 98914 68186</p>
+      <p><b>📧 Email:</b><br>bajrangenterprises7@gmail.com</p>
+    </div>
+    <div class="contact-box">
+      <iframe src="https://www.google.com/maps?q=Singhu%20Border%20Kundli&output=embed"
+      width="100%" height="260" style="border:0;"></iframe>
+    </div>
+  </div>
+</section>
+
+<a href="https://wa.me/919871088186" class="whatsapp">WhatsApp</a>
+
+<footer>
+  © 2025 Bajrang Enterprises | All Rights Reserved
+</footer>
+
+</body>
+</html>
